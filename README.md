@@ -25,7 +25,7 @@ Screenshots of the website design will be added here.
 
 ## Interactive Prototype
 
-[View the Figma Prototype](PASTE_YOUR_FIGMA_PROTOTYPE_LINK_HERE)
+(https://www.figma.com/design/414FfI0ghflhVY9KHYN2EB/Figma-basics?node-id=971-164&m=dev&t=jix9NM4X1dsB8cmV-1)
 
 ## Project Category
 
